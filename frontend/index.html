@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>File Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>File Management System</h1>
+
+        <button onclick="showFiles()">
+            Download Files
+        </button>
+
+        <button onclick="openFilePicker()">
+            Import File
+        </button>
+
+        <input
+            type="file"
+            id="fileInput"
+            hidden
+            onchange="uploadFile()"
+        >
+
+        <p id="message"></p>
+
+        <div id="fileList" hidden></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
